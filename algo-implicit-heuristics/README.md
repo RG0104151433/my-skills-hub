@@ -87,7 +87,8 @@ python skills/algo-implicit-heuristics/scripts/check_lesson.py lesson.txt \
 skills/algo-implicit-heuristics/
   SKILL.md                 # 技能正文（唯一权威来源）
   scripts/check_lesson.py  # 5.1 清单的可执行子集
-  scripts/publish_skill_to_cloud.py  # 一键上传到云端个人技能库
+scripts/
+  publish_skill_to_cloud.py  # 一键上传到云端个人技能库
 docs/
   design.md                # 设计原理、取舍与已知局限
   roadmap.md               # 从 alpha 到可发布版本的路线
